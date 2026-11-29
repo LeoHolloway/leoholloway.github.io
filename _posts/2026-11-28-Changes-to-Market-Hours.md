@@ -36,3 +36,5 @@ Active retail traders may have a harder time managing risk and executing with ex
 It probably won't change much. It seems that most exchanges are converging on 23/5 or 24/5. Crypto and prediction markets are 24/7, but they're definitely intended to cater to a different crowd.
 
 I doubt mainstream 24/7 trading will be in much demand, for the same reasons that the British and German soldiers stopped fighting on Christmas in 1914. 
+
+![](/assets/img/bull/lobster_vase.jpeg)
