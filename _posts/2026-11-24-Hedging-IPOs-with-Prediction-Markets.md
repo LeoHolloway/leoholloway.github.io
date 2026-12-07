@@ -44,8 +44,8 @@ I can't actually pull the full orderbook from Polymarket, but I have the informa
 
 ### 11/16/2026
 "Anthropic IPO: Closing Price above IPO Price on First Day?"
-- No: $0.12 ask for a payout of $1
-- Yes: $0.91 ask for a payout of $1
+- No: \\$0.12 ask for a payout of \\$1
+- Yes: \\$0.91 ask for a payout of \\$1
 
 ### 11/18/2026
 - ANT IPO price declared $83.00
@@ -78,7 +78,7 @@ That profit chart seems very juicy to me. It looks too good to be true, because 
 By the time this hedge was available, you already knew the opening price and could hypothetically sell for nearly $28.5 of profit. You should be comparing this profit chart with locking in a 34.3% return, and all of a sudden this chart is a lot less attractive. We have to go back in time, or else we have a kind of lookahead bias working against us.
 
 ## The same hedge, on the 16th 
-Remember, we don't know the IPO price yet. The chart still assumes it's priced at $83, but it's arbitrary; just pretend the $83 is a different number, and the payoff plot is the same, only it would extend for more or less distance to the left.
+Remember, we don't know the IPO price yet. The chart still assumes it's priced at \\$83, but it's arbitrary; just pretend the \\$83 is a different number, and the payoff plot is the same, only it would extend for more or less distance to the left.
 
 ![Strategy Profit Heatmap by Closing Price and Prediction Shares Bought @ 0.12](/assets/hedging-ipos-plots/profit_heatmap_11-16.png)
 
